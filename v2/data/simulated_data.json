@@ -1,0 +1,22 @@
+{
+  "NORTH": {
+    "left": 30,
+    "straight": 50,
+    "right": 20
+  },
+  "SOUTH": {
+    "left": 25,
+    "straight": 55,
+    "right": 20
+  },
+  "EAST": {
+    "left": 40,
+    "straight": 35,
+    "right": 25
+  },
+  "WEST": {
+    "left": 20,
+    "straight": 60,
+    "right": 20
+  }
+}
