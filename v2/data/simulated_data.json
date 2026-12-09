@@ -1,22 +1,87 @@
 {
-  "NORTH": {
-    "left": 30,
-    "straight": 50,
-    "right": 20
+  "project": "Overhead Intersection Traffic Analyzer",
+  "mode": "synthetic_demo",
+  "camera_mount": "direct_overhead",
+  "sample_number": 1,
+  "direction_reference": {
+    "NORTH": "top edge of camera image",
+    "SOUTH": "bottom edge of camera image",
+    "EAST": "right edge of camera image",
+    "WEST": "left edge of camera image"
   },
-  "SOUTH": {
-    "left": 25,
-    "straight": 55,
-    "right": 20
+  "movement_definition": {
+    "left": "vehicle exits through the approach's left-turn path",
+    "straight": "vehicle continues through the intersection",
+    "right": "vehicle exits through the approach's right-turn path"
   },
-  "EAST": {
-    "left": 40,
-    "straight": 35,
-    "right": 25
+  "baseline_percent": {
+    "NORTH": {
+      "left": 30,
+      "straight": 50,
+      "right": 20
+    },
+    "SOUTH": {
+      "left": 25,
+      "straight": 55,
+      "right": 20
+    },
+    "EAST": {
+      "left": 40,
+      "straight": 35,
+      "right": 25
+    },
+    "WEST": {
+      "left": 20,
+      "straight": 60,
+      "right": 20
+    }
   },
-  "WEST": {
-    "left": 20,
-    "straight": 60,
-    "right": 20
-  }
+  "traffic_counts": {
+    "NORTH": {
+      "left": 91,
+      "straight": 154,
+      "right": 61
+    },
+    "SOUTH": {
+      "left": 76,
+      "straight": 171,
+      "right": 63
+    },
+    "EAST": {
+      "left": 188,
+      "straight": 162,
+      "right": 119
+    },
+    "WEST": {
+      "left": 72,
+      "straight": 213,
+      "right": 71
+    }
+  },
+  "probabilities_percent": {
+    "NORTH": {
+      "left": 29.74,
+      "straight": 50.33,
+      "right": 19.93
+    },
+    "SOUTH": {
+      "left": 24.52,
+      "straight": 55.16,
+      "right": 20.32
+    },
+    "EAST": {
+      "left": 39.91,
+      "straight": 34.39,
+      "right": 25.69
+    },
+    "WEST": {
+      "left": 20.22,
+      "straight": 59.83,
+      "right": 19.94
+    }
+  },
+  "point_average_percent_last_8_samples": {
+    "description": "Rolling average is calculated by the dashboard from samples observed during this run."
+  },
+  "note": "These are demonstration counts, not measurements from the camera. The overhead direction labels assume NORTH is the top edge of the camera image."
 }
